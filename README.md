@@ -10,7 +10,7 @@
 
 # 📈 **Counter**
 <p align="center">
-	<img src="https://count.getloli.com/get/@emonnaja?theme=rule34" alt="emonnaja's visitor counter"/>
+	<img src="https://count.getloli.com/get/@emonnaja?theme=rule34" alt="If you're seeing this, someone has stolen my counter."/>
 	<br><br>
 	<code>Thankyou for visiting my page ;)</code>
 </p>
